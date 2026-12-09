@@ -1,0 +1,7 @@
+{
+  "csv_dir": "/Users/kaiiwasaki/Desktop/11.4.26/All_Reports",
+  "include_subfolders": false,
+  "template_path": "/Users/kaiiwasaki/Downloads/Wax Extraction Data Template (Nov. 2026) .xlsx",
+  "output_dir": "/Users/kaiiwasaki/Documents/Projects/gc2excel",
+  "target_sheet": "Raw_Data"
+}
