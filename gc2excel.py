@@ -27,10 +27,10 @@ HEADERS = [
     "Sample Info",
     "Acq. Method",
     "Time Created",
+    "Peak #",
     "Retention Time (min)",
     "Width (min)",
     "Area",
-    "Peak #",
     "Compound Name",
     "Data File",
 ]
@@ -167,10 +167,10 @@ def extract_pair_rows(prefix: str, report00_path: Path, report01_path: Path) -> 
             sample_info,
             acq_method,
             time_created,
+            peak_num,
             ret_time,
             width,
             area,
-            peak_num,
             compound,
             prefix,
         ])
