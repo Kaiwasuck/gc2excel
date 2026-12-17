@@ -1,4 +1,5 @@
-Output/
-Template/
+Output/*
+Template/*
+.idea/*
 *.json
 .DS_Store
