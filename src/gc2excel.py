@@ -730,7 +730,7 @@ def write_raw_sheet(wb, sheet_name: str, samples: list[Sample]):
 class ChemStationImporterApp:
     def __init__(self, root: tk.Tk):
         self.root = root
-        self.root.title("ChemStation CSV -> Excel Template Importer")
+        self.root.title("Wax Extraction Excel Template Exporter")
         self.root.resizable(False, False)
 
         saved = load_saved_state()
