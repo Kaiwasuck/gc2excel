@@ -1,7 +1,14 @@
 {
   "csv_dir": "/Users/kaiiwasaki/Desktop/11.4.26/All_Reports",
-  "include_subfolders": false,
-  "template_path": "/Users/kaiiwasaki/Downloads/Wax Extraction Data Template (Nov. 2026) .xlsx",
-  "output_dir": "/Users/kaiiwasaki/Documents/Projects/gc2excel",
-  "target_sheet": "Raw_Data"
+  "include_subfolders": true,
+  "template_path": "/Users/kaiiwasaki/Documents/Projects/gc2excel/Template/Wax Extraction Data Template (Nov. 2026) .xlsx",
+  "output_dir": "/Users/kaiiwasaki/Documents/Projects/gc2excel/Output",
+  "proc_sheet": "Data",
+  "raw_sheet": "Raw_Data",
+  "rt_cells": "D4, E4, F4",
+  "cal_start_cell": "D8",
+  "spike_cell": "D22",
+  "control_cell": "D18",
+  "sample_start_cell": "B30",
+  "template_data_rows": "8"
 }
