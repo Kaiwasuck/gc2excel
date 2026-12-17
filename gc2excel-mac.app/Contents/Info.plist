@@ -3,17 +3,17 @@
 <plist version="1.0">
 <dict>
 	<key>CFBundleDisplayName</key>
-	<string>gc2excel</string>
+	<string>gc2excel-mac</string>
 	<key>CFBundleExecutable</key>
-	<string>gc2excel</string>
+	<string>gc2excel-mac</string>
 	<key>CFBundleIconFile</key>
 	<string>generated-5bc4f4e0d429fc3a306d5b05fd14d5cb2b8fedc67a37576e2e194a7dac759a2f.icns</string>
 	<key>CFBundleIdentifier</key>
-	<string>gc2excel</string>
+	<string>gc2excel-mac</string>
 	<key>CFBundleInfoDictionaryVersion</key>
 	<string>6.0</string>
 	<key>CFBundleName</key>
-	<string>gc2excel</string>
+	<string>gc2excel-mac</string>
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>
