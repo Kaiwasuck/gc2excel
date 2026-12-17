@@ -1,3 +1,4 @@
 Output/
 Template/
 *.json
+.DS_Store
